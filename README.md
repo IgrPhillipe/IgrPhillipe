@@ -1,7 +1,7 @@
 <h1 align="center">Igor Aragão</h1>
 
 <p align="center">
-  Software Engineer · Recife, Brazil
+  Software Engineer in Recife, Brazil
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/igrphillipe/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/igrphillipe/">LinkedIn</a> -
   <a href="mailto:igrphillipe@gmail.com">Email</a>
 </p>
 
